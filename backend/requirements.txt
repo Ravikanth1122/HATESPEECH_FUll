@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+transformers
+torch
+whisper
+langdetect
+soundfile
+python-multipart
